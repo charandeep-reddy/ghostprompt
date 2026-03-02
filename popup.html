@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GhostPrompt</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup">
+    <div class="popup-container">
+      <!-- Header -->
+      <div class="popup-header">
+        <div class="popup-title"><span class="ghost">👻</span> GhostPrompt</div>
+        <span class="popup-version">v1.0</span>
+      </div>
+
+      <!-- Prompt Input -->
+      <div class="prompt-area">
+        <textarea
+          id="prompt-input"
+          class="prompt-textarea"
+          placeholder="Type your prompt…"
+          autofocus
+        ></textarea>
+        <div class="prompt-hint">
+          <kbd>Enter</kbd> to send · <kbd>Shift+Enter</kbd> new line
+        </div>
+      </div>
+
+      <!-- Send Button -->
+      <button id="send-btn" class="send-btn" disabled>Send to All 👻</button>
+
+      <!-- Tab Status -->
+      <div class="tab-status" id="tab-status">
+        <div class="tab-status-item" data-platform="chatgpt">
+          <span class="status-dot" id="dot-chatgpt"></span>
+          <span class="platform-name">ChatGPT</span>
+        </div>
+        <div class="tab-status-item" data-platform="claude">
+          <span class="status-dot" id="dot-claude"></span>
+          <span class="platform-name">Claude</span>
+        </div>
+        <div class="tab-status-item" data-platform="gemini">
+          <span class="status-dot" id="dot-gemini"></span>
+          <span class="platform-name">Gemini</span>
+        </div>
+        <div class="tab-status-item" data-platform="grok">
+          <span class="status-dot" id="dot-grok"></span>
+          <span class="platform-name">Grok</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
