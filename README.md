@@ -84,6 +84,10 @@ Also update the matching fallback selectors in `background.js` → `executeInjec
 - Accent: violet `#7C3AED`
 - Font: `system-ui`
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ---
 
 Built with 👻 by Psydevx
